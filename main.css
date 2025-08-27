@@ -1,0 +1,17 @@
+table, th,tr td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    border-radius:colapse(5px); 
+}
+.message {
+    background-color: #f9f9f9;
+    width: 40px;
+    border-radius: 5px;
+}
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    background-color: #86838379;
+}
